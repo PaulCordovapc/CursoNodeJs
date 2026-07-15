@@ -1,0 +1,23 @@
+{
+  "name": "cursonodejs",
+  "version": "0.0.1",
+  "description": "Repasando a fondo Node js",
+  "homepage": "https://github.com/PaulCordovapc/CursoNodeJs#readme",
+  "bugs": {
+    "url": "https://github.com/PaulCordovapc/CursoNodeJs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PaulCordovapc/CursoNodeJs.git"
+  },
+  "license": "ISC",
+  "author": "Paul Cordova",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/app.js",
+    "start:dev": "echo 'Hola mundo desde dev  '",
+    "start:stag": "echo 'Hola mundo desde dev  '"
+  }
+}
